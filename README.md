@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hola, soy Franco Ascacibar 👋
 
-<!--
-**FrancoAscacibar/FrancoAscacibar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de programación y sistemas en la **UTN**, enfocado en el desarrollo web y backend con **Python** y **Django**.
 
-Here are some ideas to get you started:
+### 🛠️ Tecnologías y herramientas
+* **Lenguajes:** Python, SQL, HTML, CSS
+* **Frameworks y librerías:** Django, NumPy, pytest
+* **Bases de datos:** SQLite, SQL Server (SSMS)
+* **Entorno:** Git, GitHub, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📌 En qué estoy trabajando
+* Desarrollo y mejora de una aplicación web en Django para la gestión y reserva de canchas deportivas (turnos, señas y estados de pago).
+
+### 🎯 Próximos objetivos
+* Desarrollo de una aplicacion web en Django para la administracion de una biblioteca con carga de libros, autores, y gestion de prestamos
+
+### 📫 Contacto
+* [LinkedIn] https://www.linkedin.com/in/francoascacibar/
+* 📧 [Mail] francoascacibar@gmail.com
